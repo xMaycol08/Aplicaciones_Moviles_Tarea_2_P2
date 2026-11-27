@@ -1,0 +1,39 @@
+# Gradle / build
+.gradle/
+build/
+app/build/
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+
+# Artefactos
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+bin/
+gen/
+out/
+release/
+
+# Sistema / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Secretos: nunca subir llaves ni credenciales
+*.jks
+*.keystore
+.env
+# google-services.json
+
+# Excepciones: el wrapper SÍ se versiona
+!gradle/wrapper/gradle-wrapper.jar
+!gradlew
+!gradlew.bat

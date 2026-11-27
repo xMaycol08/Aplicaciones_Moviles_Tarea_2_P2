@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primario">#1565C0</color>
+    <color name="primario_oscuro">#0D47A1</color>
+    <color name="sobre_primario">#FFFFFF</color>
+    <color name="secundario">#00897B</color>
+
+    <!-- Colores de los tipos de evento -->
+    <color name="alerta">#FFA000</color>
+    <color name="posible_caida">#D32F2F</color>
+
+    <!-- Estado del monitoreo -->
+    <color name="monitoreo_activo">#2E7D32</color>
+    <color name="monitoreo_detenido">#757575</color>
+
+    <color name="fondo">#F5F7FA</color>
+</resources>

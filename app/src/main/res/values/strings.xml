@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AlertaMovimiento</string>
+
+    <!-- Navegación inferior -->
+    <string name="nav_inicio">Inicio</string>
+    <string name="nav_sensor">Sensor</string>
+    <string name="nav_eventos">Eventos</string>
+
+    <!-- Pantalla Inicio -->
+    <string name="inicio_titulo">AlertaMovimiento</string>
+    <string name="inicio_descripcion">Usa el acelerómetro del dispositivo para detectar movimientos bruscos y posibles caídas, y guarda cada evento con su fecha, hora y valores X, Y, Z.</string>
+    <string name="inicio_estado_titulo">Estado del monitoreo</string>
+    <string name="inicio_monitoreo_activo">Monitoreo activo</string>
+    <string name="inicio_monitoreo_detenido">Monitoreo detenido</string>
+    <string name="inicio_resumen_titulo">Eventos registrados</string>
+    <string name="inicio_total">Total: %1$d</string>
+    <string name="inicio_alertas">Alertas: %1$d</string>
+    <string name="inicio_caidas">Posibles caídas: %1$d</string>
+    <string name="inicio_ultimo_titulo">Último evento</string>
+    <string name="inicio_sin_eventos">Aún no hay eventos registrados</string>
+    <string name="inicio_ultimo_tipo">Tipo: %1$s</string>
+    <string name="inicio_ultimo_fecha">Fecha: %1$s</string>
+    <string name="inicio_ultimo_hora">Hora: %1$s</string>
+    <string name="inicio_ultimo_xyz">X: %1$.2f   Y: %2$.2f   Z: %3$.2f</string>
+    <string name="inicio_ir_sensor">Ir al sensor</string>
+    <string name="cd_icono_estado">Icono del estado del monitoreo</string>
+</resources>
