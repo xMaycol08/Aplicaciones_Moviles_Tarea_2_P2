@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="sensor_titulo">Acelerómetro</string>
+    <string name="sensor_iniciar">Iniciar</string>
+    <string name="sensor_detener">Detener</string>
+    <string name="sensor_detenido">Monitoreo detenido</string>
+    <string name="sensor_esperando">Esperando la primera lectura…</string>
+    <string name="sensor_ausente">Este dispositivo no tiene acelerómetro.</string>
+    <string name="sensor_error">No se pudo iniciar el acelerómetro. Vuelve a intentarlo.</string>
+    <string name="sensor_normal">Normal</string>
+    <string name="sensor_sin_lecturas">X: —\nY: —\nZ: —\nIntensidad: —</string>
+    <string name="sensor_lecturas">X: %1$.2f m/s²\nY: %2$.2f m/s²\nZ: %3$.2f m/s²\nIntensidad: %4$.2f m/s²</string>
+</resources>
