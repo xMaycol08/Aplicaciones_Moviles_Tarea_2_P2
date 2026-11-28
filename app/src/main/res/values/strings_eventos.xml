@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="eventos_titulo">Historial de eventos</string>
+    <string name="eventos_subtitulo">Movimientos bruscos y posibles caídas detectadas</string>
+    <string name="eventos_contador">%1$d eventos</string>
+    <string name="eventos_contador_uno">1 evento</string>
+
+    <!-- Filtros -->
+    <string name="eventos_filtro_todos">Todos</string>
+    <string name="eventos_filtro_alerta">Alerta</string>
+    <string name="eventos_filtro_caida">Posible caída</string>
+
+    <!-- Acciones -->
+    <string name="eventos_borrar_historial">Borrar historial</string>
+    <string name="eventos_confirmar_borrar_titulo">Borrar historial</string>
+    <string name="eventos_confirmar_borrar_mensaje">¿Estás seguro de que deseas eliminar todos los eventos registrados? Esta acción no se puede deshacer.</string>
+    <string name="eventos_accion_eliminar">Eliminar</string>
+    <string name="eventos_accion_cancelar">Cancelar</string>
+    <string name="eventos_accion_cerrar">Cerrar</string>
+
+    <!-- Estado vacío -->
+    <string name="eventos_vacio">Sin eventos registrados</string>
+    <string name="eventos_vacio_filtro">No hay eventos para el filtro seleccionado</string>
+
+    <!-- Ítem y detalle -->
+    <string name="eventos_fecha_hora">%1$s • %2$s</string>
+    <string name="eventos_intensidad">Intensidad: %1$.2f m/s²</string>
+    <string name="eventos_xyz">X: %1$.2f   Y: %2$.2f   Z: %3$.2f</string>
+    <string name="eventos_detalle_titulo">Detalle del evento</string>
+    <string name="eventos_detalle_mensaje">Tipo: %1$s\nFecha: %2$s\nHora: %3$s\n\nLecturas del acelerómetro:\n• Eje X: %4$.2f m/s²\n• Eje Y: %5$.2f m/s²\n• Eje Z: %6$.2f m/s²\n• Intensidad total: %7$.2f m/s²</string>
+</resources>

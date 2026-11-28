@@ -15,7 +15,7 @@ public final class AcelerometroManager implements SensorEventListener {
     private final SensorManager manager;
     private final Sensor sensor;
     private final Listener listener;
-    private final boolean activo;
+    private  boolean activo;
 
     public AcelerometroManager(Context context, Listener listener){
         this.listener = listener;
@@ -36,7 +36,7 @@ public final class AcelerometroManager implements SensorEventListener {
     }
 
     public void detener() {
-        if (acivo){
+        if (activo){
             activo = false;
             manager.unregisterListener(this);
         }
