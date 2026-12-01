@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">AlertaMovimiento</string>
+    <string name="app_name">Alerta Movimiento</string>
 
     <!-- Navegación inferior -->
     <string name="nav_inicio">Inicio</string>
@@ -8,7 +8,7 @@
     <string name="nav_eventos">Eventos</string>
 
     <!-- Pantalla Inicio -->
-    <string name="inicio_titulo">AlertaMovimiento</string>
+    <string name="inicio_titulo">Alerta Movimiento</string>
     <string name="inicio_descripcion">Usa el acelerómetro del dispositivo para detectar movimientos bruscos y posibles caídas, y guarda cada evento con su fecha, hora y valores X, Y, Z.</string>
     <string name="inicio_estado_titulo">Estado del monitoreo</string>
     <string name="inicio_monitoreo_activo">Monitoreo activo</string>

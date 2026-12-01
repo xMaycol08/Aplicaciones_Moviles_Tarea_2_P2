@@ -56,15 +56,21 @@ public class SensorFragment extends Fragment {
         binding.btnIniciar.setEnabled(!activo && acelerometro.disponible());
         binding.btnDetener.setEnabled(activo);
         binding.txtEstado.setText(mensaje);
-        binding.txtLecturas.setText(R.string.sensor_sin_lecturas);
+        binding.txtLecturaX.setText(R.string.sensor_valor_sin_lecturas);
+        binding.txtLecturaY.setText(R.string.sensor_valor_sin_lecturas);
+        binding.txtLecturaZ.setText(R.string.sensor_valor_sin_lecturas);
+        binding.txtLecturaIntensidad.setText(R.string.sensor_valor_sin_lecturas);
     }
 
     private void mostrarLectura(float x, float y, float z, long tiempoNs) {
         TipoEvento tipo = detector.procesar(x, y, z, tiempoNs);
         binding.txtEstado.setText(tipo == null
                 ? getString(R.string.sensor_normal) : tipo.getEtiqueta());
-        binding.txtLecturas.setText(getString(R.string.sensor_lecturas,
-                x, y, z, detector.getIntensidad()));
+        binding.txtLecturaX.setText(getString(R.string.sensor_valor_lectura, x));
+        binding.txtLecturaY.setText(getString(R.string.sensor_valor_lectura, y));
+        binding.txtLecturaZ.setText(getString(R.string.sensor_valor_lectura, z));
+        binding.txtLecturaIntensidad.setText(getString(
+                R.string.sensor_valor_lectura, detector.getIntensidad()));
     }
 
     @Override

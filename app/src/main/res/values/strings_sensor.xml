@@ -8,6 +8,11 @@
     <string name="sensor_ausente">Este dispositivo no tiene acelerómetro.</string>
     <string name="sensor_error">No se pudo iniciar el acelerómetro. Vuelve a intentarlo.</string>
     <string name="sensor_normal">Normal</string>
-    <string name="sensor_sin_lecturas">X: —\nY: —\nZ: —\nIntensidad: —</string>
-    <string name="sensor_lecturas">X: %1$.2f m/s²\nY: %2$.2f m/s²\nZ: %3$.2f m/s²\nIntensidad: %4$.2f m/s²</string>
+    <string name="sensor_lecturas_titulo">Lecturas del acelerómetro</string>
+    <string name="sensor_eje_x">Eje X</string>
+    <string name="sensor_eje_y">Eje Y</string>
+    <string name="sensor_eje_z">Eje Z</string>
+    <string name="sensor_intensidad">Intensidad</string>
+    <string name="sensor_valor_sin_lecturas">— m/s²</string>
+    <string name="sensor_valor_lectura">%1$.2f m/s²</string>
 </resources>
